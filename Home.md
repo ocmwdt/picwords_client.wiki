@@ -1,2 +1,3 @@
-Welcome to the picwords_client wiki!
+# Picwords_client wiki
+
 
